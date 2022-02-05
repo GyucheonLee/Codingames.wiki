@@ -2,15 +2,15 @@
 
 ## **=> ID "9002" 밑에 있는 "View Last Battles" 클릭 시 경기 관람 가능**
 
-- 본선 : 개인전 4위, 단체전 10위 / 전체 221
+- 본선 : 개인전 4위, 단체전 10위 / 전체 221 (2021.09.14 기준)
 
   https://www.codingame.com/leaderboards/contests/samsung-algorithm-contest-2021/global
 
-- 시범경기 1차 : 국내 1위, 세계 189위 / 전체 135,914 
+- 시범경기 1차 : 국내 1위, 세계 189위 / 전체 135,914 (2021.07.09 기준)
   
   https://www.codingame.com/multiplayer/bot-programming/coders-strike-back/leaderboard?column=COUNTRY&value=KR
 
-- 시범경기 3차 : 국내 2위, 세계 191위 / 전체 6,281
+- 시범경기 3차 : 국내 2위, 세계 191위 / 전체 6,281 ((2021.08.20 기준)
 
   https://www.codingame.com/multiplayer/bot-programming/spring-challenge-2020/leaderboard?column=COUNTRY&value=KR
   
