@@ -5,6 +5,8 @@
 - 본선 : 개인전 4위, 단체전 10위 / 전체 221 (2021.09.14 기준)
 
   https://www.codingame.com/leaderboards/contests/samsung-algorithm-contest-2021/global
+![1](https://user-images.githubusercontent.com/93148662/152644900-49e28c4f-3149-4c3f-a045-82ba5bd63e3f.png)
+
 
 - 시범경기 1차 : 국내 1위, 세계 189위 / 전체 135,914 (2021.07.09 기준)
   
