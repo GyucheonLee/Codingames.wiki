@@ -16,10 +16,12 @@
   2022년 2월 현재 해당 게임명 변경됨. (Coders Strike Back => MAD POD RACING)
   https://www.codingame.com/multiplayer/bot-programming/mad-pod-racing/leaderboard?column=COUNTRY&value=KR
 
-- 시범경기 3차 : 국내 2위, 세계 191위 / 전체 6,281 ((2021.08.20 기준)
+
+- 시범경기 3차 : 국내 2위, 세계 213위 / 전체 6,406 (2021.08.20 기준)
 
   https://www.codingame.com/multiplayer/bot-programming/spring-challenge-2020/leaderboard?column=COUNTRY&value=KR
   ![3](https://user-images.githubusercontent.com/93148662/152645239-035d93ed-48a7-4164-86d7-b9b1eabea5a7.png)
+
 
 ※ 적용 알고리즘
 Neural Network, Path Find, Multi-agent, 기하, BFS, DFS 등
